@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medtasty - أصبح للطب طعم</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Poppins:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1 class="logo-text">Medtasty</h1>
+                    <p class="logo-tagline" data-ar="أصبح للطب طعم" data-en="Where medical meets taste">أصبح للطب طعم</p>
+                </div>
+                <nav class="nav" id="nav">
+                    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                    <ul class="nav-list" id="navList">
+                        <li><a href="#home" class="nav-link" data-ar="الرئيسية" data-en="Home">الرئيسية</a></li>
+                        <li><a href="#about" class="nav-link" data-ar="من نحن" data-en="About">من نحن</a></li>
+                        <li><a href="#courses" class="nav-link" data-ar="الدورات" data-en="Courses">الدورات</a></li>
+                        <li><a href="#faq" class="nav-link" data-ar="الأسئلة الشائعة" data-en="FAQ">الأسئلة الشائعة</a></li>
+                        <li><a href="#contact" class="nav-link" data-ar="تواصل معنا" data-en="Contact">تواصل معنا</a></li>
+                    </ul>
+                </nav>
+                <button class="lang-toggle" id="langToggle">
+                    <span class="lang-icon">🌐</span>
+                    <span class="lang-text" data-ar="English" data-en="العربية">English</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h2 class="hero-title" data-ar="أصبح للطب طعم مع Medtasty" data-en="Where Medical Meets Taste with Medtasty">أصبح للطب طعم مع Medtasty</h2>
+                    <p class="hero-subtitle" data-ar="منصّة تعليمية مخصّصة للمجال الصحي تربط الطلّاب بأفضل الأطباء والمدرسين" data-en="An educational platform specialized in healthcare connecting students with the best doctors and instructors">منصّة تعليمية مخصّصة للمجال الصحي تربط الطلّاب بأفضل الأطباء والمدرسين</p>
+                    <div class="hero-buttons">
+                        <a href="#courses" class="btn btn-primary" data-ar="استكشف الدورات" data-en="Explore Courses">استكشف الدورات</a>
+                        <a href="#faq" class="btn btn-secondary" data-ar="شاهد فيديو تجريبي" data-en="Watch Demo Video">شاهد فيديو تجريبي</a>
+                    </div>
+                </div>
+                <div class="hero-illustration">
+                    <svg viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="250" cy="250" r="200" fill="#00C2CB" opacity="0.1"/>
+                        <circle cx="250" cy="250" r="150" fill="#00C2CB" opacity="0.2"/>
+                        <path d="M250 150 L270 170 L320 120" stroke="#00C2CB" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                        <rect x="200" y="200" width="100" height="120" rx="10" fill="#004E64"/>
+                        <rect x="210" y="220" width="80" height="15" rx="3" fill="#00C2CB"/>
+                        <rect x="210" y="245" width="80" height="15" rx="3" fill="#7CBF94"/>
+                        <rect x="210" y="270" width="80" height="15" rx="3" fill="#B3B3D1"/>
+                        <circle cx="350" cy="300" r="30" fill="#7CBF94"/>
+                        <path d="M350 285 L350 315 M335 300 L365 300" stroke="white" stroke-width="4" stroke-linecap="round"/>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-ar="من نحن؟" data-en="Who Are We?">من نحن؟</h2>
+                <p class="section-subtitle" data-ar="نحن زملاء لكل طالب طب أو طالب في المجال الصحي. مررنا بنفس المراحل التي تمر بها، مررنا بفترة ضياع تمنينا فيها لو أن هناك من مد يد العون لنا كي يسهل علينا فكرة البحث عن مصدر لتلقي المعلومة وتسهيل ذلك علينا. ولهذا نشأت فكرة منصتنا Medtasty كي نكون أداة تسهل حفظ وفهم المعلومة في المجال الصحي." data-en="We are companions for every medical student or student in the health field. We went through the same stages you are going through. We went through a period of confusion where we wished someone would lend us a helping hand to make it easier for us to search for a source to receive information. That's why our platform Medtasty was created to be a tool that makes it easier to memorize and understand information in the health field.">نحن زملاء لكل طالب طب أو طالب في المجال الصحي. مررنا بنفس المراحل التي تمر بها، مررنا بفترة ضياع تمنينا فيها لو أن هناك من مد يد العون لنا كي يسهل علينا فكرة البحث عن مصدر لتلقي المعلومة وتسهيل ذلك علينا. ولهذا نشأت فكرة منصتنا Medtasty كي نكون أداة تسهل حفظ وفهم المعلومة في المجال الصحي.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">✓</div>
+                    <h3 class="feature-title" data-ar="مصادر موثوقة" data-en="Trusted Sources">مصادر موثوقة</h3>
+                    <p class="feature-description" data-ar="محتوى تعليمي من أطباء ومدرسين معتمدين" data-en="Educational content from certified doctors and instructors">محتوى تعليمي من أطباء ومدرسين معتمدين</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💡</div>
+                    <h3 class="feature-title" data-ar="أسلوب مبسط" data-en="Simplified Approach">أسلوب مبسط</h3>
+                    <p class="feature-description" data-ar="شرح سهل وواضح يناسب جميع المستويات" data-en="Easy and clear explanation suitable for all levels">شرح سهل وواضح يناسب جميع المستويات</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⭐</div>
+                    <h3 class="feature-title" data-ar="مدرسون متميزون" data-en="Expert Instructors">مدرسون متميزون</h3>
+                    <p class="feature-description" data-ar="نخبة من الأطباء والمدرسين المتخصصين" data-en="Elite doctors and specialized instructors">نخبة من الأطباء والمدرسين المتخصصين</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📱</div>
+                    <h3 class="feature-title" data-ar="منصات متعددة" data-en="Multi-platform">منصات متعددة</h3>
+                    <p class="feature-description" data-ar="متاح على جميع الأجهزة والمنصات" data-en="Available on all devices and platforms">متاح على جميع الأجهزة والمنصات</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section class="courses" id="courses">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-ar="دورات لجميع التخصصات الصحية" data-en="Courses for All Health Specialties">دورات لجميع التخصصات الصحية</h2>
+            </div>
+            <div class="courses-grid">
+                <div class="course-card">
+                    <div class="course-icon">🩺</div>
+                    <h3 class="course-title" data-ar="طب عام" data-en="General Medicine">طب عام</h3>
+                    <p class="course-description" data-ar="دورات شاملة في الطب العام لطلاب كليات الطب" data-en="Comprehensive courses in general medicine for medical students">دورات شاملة في الطب العام لطلاب كليات الطب</p>
+                    <button class="btn btn-outline" data-ar="تعرف أكثر" data-en="Learn More">تعرف أكثر</button>
+                </div>
+                <div class="course-card">
+                    <div class="course-icon">🦷</div>
+                    <h3 class="course-title" data-ar="طب الأسنان" data-en="Dentistry">طب الأسنان</h3>
+                    <p class="course-description" data-ar="دورات متخصصة في طب الأسنان والعلاج السني" data-en="Specialized courses in dentistry and dental treatment">دورات متخصصة في طب الأسنان والعلاج السني</p>
+                    <button class="btn btn-outline" data-ar="تعرف أكثر" data-en="Learn More">تعرف أكثر</button>
+                </div>
+                <div class="course-card">
+                    <div class="course-icon">💊</div>
+                    <h3 class="course-title" data-ar="الصيدلة" data-en="Pharmacy">الصيدلة</h3>
+                    <p class="course-description" data-ar="دورات في علم الصيدلة والعقاقير الطبية" data-en="Courses in pharmacology and medical drugs">دورات في علم الصيدلة والعقاقير الطبية</p>
+                    <button class="btn btn-outline" data-ar="تعرف أكثر" data-en="Learn More">تعرف أكثر</button>
+                </div>
+                <div class="course-card">
+                    <div class="course-icon">👨‍⚕️</div>
+                    <h3 class="course-title" data-ar="التمريض" data-en="Nursing">التمريض</h3>
+                    <p class="course-description" data-ar="دورات في التمريض والرعاية الصحية" data-en="Courses in nursing and healthcare">دورات في التمريض والرعاية الصحية</p>
+                    <button class="btn btn-outline" data-ar="تعرف أكثر" data-en="Learn More">تعرف أكثر</button>
+                </div>
+                <div class="course-card">
+                    <div class="course-icon">🏃</div>
+                    <h3 class="course-title" data-ar="العلاج الفيزيائي" data-en="Physical Therapy">العلاج الفيزيائي</h3>
+                    <p class="course-description" data-ar="دورات في العلاج الطبيعي والتأهيل" data-en="Courses in physical therapy and rehabilitation">دورات في العلاج الطبيعي والتأهيل</p>
+                    <button class="btn btn-outline" data-ar="تعرف أكثر" data-en="Learn More">تعرف أكثر</button>
+                </div>
+                <div class="course-card">
+                    <div class="course-icon">🔬</div>
+                    <h3 class="course-title" data-ar="تخصصات أخرى" data-en="Other Specialties">تخصصات أخرى</h3>
+                    <p class="course-description" data-ar="دورات في مختلف التخصصات الصحية الأخرى" data-en="Courses in various other health specialties">دورات في مختلف التخصصات الصحية الأخرى</p>
+                    <button class="btn btn-outline" data-ar="تعرف أكثر" data-en="Learn More">تعرف أكثر</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-ar="الأسئلة الشائعة" data-en="Frequently Asked Questions">الأسئلة الشائعة</h2>
+            </div>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span data-ar="من نحن؟" data-en="Who are we?">من نحن؟</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p data-ar="نحن زملاء لكل طالب طب أو طالب في المجال الصحي. مررنا بنفس المراحل التي تمر بها، مررنا بفترة ضياع تمنينا فيها لو أن هناك من مد يد العون لنا كي يسهل علينا فكرة البحث عن مصدر لتلقي المعلومة وتسهيل ذلك علينا. ولهذا نشأت فكرة منصتنا Medtasty كي نكون أداة تسهل حفظ وفهم المعلومة في المجال الصحي. نؤمن أن التعليم الطبي مش لازم يكون جاف وصعب، رؤيتنا هي جعل العلوم الصحية أسهل وأمتع وألذ، بحيث تصل للطالب بطريقة تشبه مذاق شيء يحبه، فيستمتع به ويفهمه ويحتفظ به." data-en="We are companions for every medical student or student in the health field. We went through the same stages you are going through. We went through a period of confusion where we wished someone would lend us a helping hand to make it easier for us to search for a source to receive information. That's why our platform Medtasty was created to be a tool that makes it easier to memorize and understand information in the health field. We believe that medical education doesn't have to be dry and difficult. Our vision is to make health sciences easier, more enjoyable, and more delicious.">نحن زملاء لكل طالب طب أو طالب في المجال الصحي. مررنا بنفس المراحل التي تمر بها، مررنا بفترة ضياع تمنينا فيها لو أن هناك من مد يد العون لنا كي يسهل علينا فكرة البحث عن مصدر لتلقي المعلومة وتسهيل ذلك علينا. ولهذا نشأت فكرة منصتنا Medtasty كي نكون أداة تسهل حفظ وفهم المعلومة في المجال الصحي. نؤمن أن التعليم الطبي مش لازم يكون جاف وصعب، رؤيتنا هي جعل العلوم الصحية أسهل وأمتع وألذ، بحيث تصل للطالب بطريقة تشبه مذاق شيء يحبه، فيستمتع به ويفهمه ويحتفظ به.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span data-ar="ما هي الدورات التي نقدمها؟" data-en="What courses do we offer?">ما هي الدورات التي نقدمها؟</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p data-ar="دوراتنا مقدمة لجميع الطلاب في المجال الصحي (طب، طب أسنان، صيدلة، تمريض، علاج فيزيائي وغيرها...). يمكنك التأكد عما إذا كان الكورس مناسب لك على حسب التخصص والجامعة والدولة التي تدرس بها. نحرص على توفير محتوى تعليمي من مصادر موثوقة بأسلوب مبسط يجمع بين المصداقية في التعليم الطبي وسهولة الحصول على العلم وفهمه." data-en="Our courses are offered to all students in the health field (medicine, dentistry, pharmacy, nursing, physical therapy, and others...). You can check whether the course is suitable for you based on your specialty, university, and country where you study. We ensure to provide educational content from reliable sources in a simplified manner that combines credibility in medical education with ease of obtaining and understanding knowledge.">دوراتنا مقدمة لجميع الطلاب في المجال الصحي (طب، طب أسنان، صيدلة، تمريض، علاج فيزيائي وغيرها...). يمكنك التأكد عما إذا كان الكورس مناسب لك على حسب التخصص والجامعة والدولة التي تدرس بها. نحرص على توفير محتوى تعليمي من مصادر موثوقة بأسلوب مبسط يجمع بين المصداقية في التعليم الطبي وسهولة الحصول على العلم وفهمه.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span data-ar="ما هي طرق التواصل المتاحة لديكم؟" data-en="What contact methods are available?">ما هي طرق التواصل المتاحة لديكم؟</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p data-ar="يمكنك التواصل معنا عبر واتساب وتيليجرام وانستقرام" data-en="You can contact us via WhatsApp, Telegram, and Instagram">يمكنك التواصل معنا عبر واتساب وتيليجرام وانستقرام</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span data-ar="هل يوجد فيديوهات ومحاضرات مجانية للتجربة؟" data-en="Are there free videos and lectures for trial?">هل يوجد فيديوهات ومحاضرات مجانية للتجربة؟</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p data-ar="نعم يوجد! لدينا فيديوهات مجانية مسجلة على قناة اليوتيوب الخاصة بنا 🥰 يمكنك مشاهدتها للتعرف على أسلوبنا في التدريس وجودة المحتوى قبل الاشتراك." data-en="Yes, there are! We have free videos recorded on our YouTube channel 🥰 You can watch them to get to know our teaching style and content quality before subscribing.">نعم يوجد! لدينا فيديوهات مجانية مسجلة على قناة اليوتيوب الخاصة بنا 🥰 يمكنك مشاهدتها للتعرف على أسلوبنا في التدريس وجودة المحتوى قبل الاشتراك.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span data-ar="ما هي طرق الدفع والاشتراك المتاحة؟" data-en="What payment and subscription methods are available?">ما هي طرق الدفع والاشتراك المتاحة؟</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p data-ar="نوفر طرق دفع متعددة حسب موقعك - من داخل مصر طرق دفع محلية متاحة - من داخل السعودية طرق دفع محلية متاحة - من باقي دول العالم طرق دفع دولية متاحة. للمزيد من التفاصيل حول طرق الدفع المتاحة في بلدك، يرجى التواصل معنا." data-en="We provide multiple payment methods depending on your location - From Egypt local payment methods available - From Saudi Arabia local payment methods available - From other countries international payment methods available. For more details about payment methods available in your country, please contact us.">نوفر طرق دفع متعددة حسب موقعك - من داخل مصر طرق دفع محلية متاحة - من داخل السعودية طرق دفع محلية متاحة - من باقي دول العالم طرق دفع دولية متاحة. للمزيد من التفاصيل حول طرق الدفع المتاحة في بلدك، يرجى التواصل معنا.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span data-ar="كيف يمكنني متابعة الكورسات؟" data-en="How can I follow the courses?">كيف يمكنني متابعة الكورسات؟</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p data-ar="ستكون متابعة الكورسات عن طريق تطبيق Medtasty الخاص بنا المتاح على جميع المنصات المختلفة - Android و iOS و Huawei و Microsoft. يمكنك تحميل التطبيق والوصول إلى جميع دوراتك بسهولة من أي جهاز." data-en="Courses will be followed through our Medtasty application available on all different platforms - Android, iOS, Huawei, and Microsoft. You can download the app and access all your courses easily from any device.">ستكون متابعة الكورسات عن طريق تطبيق Medtasty الخاص بنا المتاح على جميع المنصات المختلفة - Android و iOS و Huawei و Microsoft. يمكنك تحميل التطبيق والوصول إلى جميع دوراتك بسهولة من أي جهاز.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-ar="تواصل معنا" data-en="Contact Us">تواصل معنا</h2>
+            </div>
+            <div class="contact-grid">
+                <a href="#" class="contact-card">
+                    <div class="contact-icon">💬</div>
+                    <h3 class="contact-title">WhatsApp</h3>
+                    <p class="contact-description" data-ar="تواصل معنا عبر واتساب" data-en="Contact us via WhatsApp">تواصل معنا عبر واتساب</p>
+                </a>
+                <a href="#" class="contact-card">
+                    <div class="contact-icon">✈️</div>
+                    <h3 class="contact-title">Telegram</h3>
+                    <p class="contact-description" data-ar="انضم إلى قناتنا على تيليجرام" data-en="Join our Telegram channel">انضم إلى قناتنا على تيليجرام</p>
+                </a>
+                <a href="#" class="contact-card">
+                    <div class="contact-icon">📸</div>
+                    <h3 class="contact-title">Instagram</h3>
+                    <p class="contact-description" data-ar="تابعنا على انستقرام" data-en="Follow us on Instagram">تابعنا على انستقرام</p>
+                </a>
+                <a href="#" class="contact-card">
+                    <div class="contact-icon">▶️</div>
+                    <h3 class="contact-title">YouTube</h3>
+                    <p class="contact-description" data-ar="شاهد فيديوهاتنا المجانية" data-en="Watch our free videos">شاهد فيديوهاتنا المجانية</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3 class="footer-logo">Medtasty</h3>
+                    <p class="footer-tagline" data-ar="أصبح للطب طعم" data-en="Where medical meets taste">أصبح للطب طعم</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#home" data-ar="الرئيسية" data-en="Home">الرئيسية</a>
+                    <a href="#about" data-ar="من نحن" data-en="About">من نحن</a>
+                    <a href="#courses" data-ar="الدورات" data-en="Courses">الدورات</a>
+                    <a href="#faq" data-ar="الأسئلة الشائعة" data-en="FAQ">الأسئلة الشائعة</a>
+                    <a href="#contact" data-ar="تواصل معنا" data-en="Contact">تواصل معنا</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-ar="© 2025 Medtasty. جميع الحقوق محفوظة" data-en="© 2025 Medtasty. All rights reserved.">© 2025 Medtasty. جميع الحقوق محفوظة</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Chatbot Button -->
+    <button class="chatbot-button" id="chatbotButton" aria-label="Open chatbot">
+        <span class="chatbot-icon">💬</span>
+        <span class="chatbot-text" data-ar="اسأل المساعد الذكي" data-en="Ask AI Assistant">اسأل المساعد الذكي</span>
+    </button>
+
+    <!-- Chatbot Modal -->
+    <div class="chatbot-modal" id="chatbotModal">
+        <div class="chatbot-container">
+            <div class="chatbot-header">
+                <h3 class="chatbot-title" data-ar="مساعد Medtasty الذكي" data-en="Medtasty AI Assistant">مساعد Medtasty الذكي</h3>
+                <button class="chatbot-close" id="chatbotClose" aria-label="Close chatbot">×</button>
+            </div>
+            <div class="chatbot-messages" id="chatbotMessages">
+                <div class="bot-message">
+                    <div class="message-content" data-ar="مرحباً! كيف يمكنني مساعدتك؟ 😊" data-en="Hello! How can I help you? 😊">مرحباً! كيف يمكنني مساعدتك؟ 😊</div>
+                </div>
+            </div>
+            <div class="quick-questions" id="quickQuestions">
+                <button class="quick-question" data-question="من نحن" data-ar="من نحن؟" data-en="Who are we?">من نحن؟</button>
+                <button class="quick-question" data-question="الدورات" data-ar="ما الدورات المتاحة؟" data-en="What courses?">ما الدورات المتاحة؟</button>
+                <button class="quick-question" data-question="تواصل" data-ar="كيف أتواصل معكم؟" data-en="How to contact?">كيف أتواصل معكم؟</button>
+            </div>
+            <div class="chatbot-input-container">
+                <input type="text" class="chatbot-input" id="chatbotInput" data-ar-placeholder="اكتب سؤالك هنا..." data-en-placeholder="Type your question here..." placeholder="اكتب سؤالك هنا...">
+                <button class="chatbot-send" id="chatbotSend" aria-label="Send message">➤</button>
+            </div>
+            <button class="new-conversation" id="newConversation" data-ar="بدء محادثة جديدة" data-en="New Conversation">بدء محادثة جديدة</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
